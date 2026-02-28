@@ -1,0 +1,100 @@
+{
+  "roles": [
+    {
+      "title": "Data Scientist",
+      "category": "AI & Data",
+      "icon": "📊",
+      "description": "Analyze complex datasets to extract insights and build predictive models.",
+      "core": ["python", "machine learning", "statistics", "data analysis", "pandas", "numpy"],
+      "optional": ["deep learning", "sql", "tensorflow", "pytorch", "scikit-learn", "matplotlib", "seaborn", "jupyter", "r programming", "spark"]
+    },
+    {
+      "title": "Machine Learning Engineer",
+      "category": "AI & Data",
+      "icon": "🤖",
+      "description": "Design, build, and deploy machine learning systems at scale.",
+      "core": ["python", "machine learning", "deep learning", "mlops", "model deployment"],
+      "optional": ["docker", "pytorch", "tensorflow", "kubernetes", "fastapi", "airflow", "feature engineering", "a/b testing", "distributed computing", "ray"]
+    },
+    {
+      "title": "Backend Developer",
+      "category": "Software Engineering",
+      "icon": "⚙️",
+      "description": "Build robust server-side applications and APIs.",
+      "core": ["python", "fastapi", "sql", "rest api", "databases"],
+      "optional": ["docker", "redis", "postgresql", "mongodb", "graphql", "microservices", "celery", "rabbitmq", "authentication", "unit testing"]
+    },
+    {
+      "title": "Frontend Developer",
+      "category": "Software Engineering",
+      "icon": "🎨",
+      "description": "Build responsive and interactive user interfaces.",
+      "core": ["javascript", "react", "html", "css", "typescript"],
+      "optional": ["nextjs", "redux", "tailwind", "webpack", "jest", "figma", "accessibility", "performance optimization", "storybook", "graphql"]
+    },
+    {
+      "title": "DevOps Engineer",
+      "category": "Infrastructure",
+      "icon": "🔧",
+      "description": "Automate and optimize software delivery pipelines and infrastructure.",
+      "core": ["docker", "kubernetes", "linux", "ci/cd", "bash scripting"],
+      "optional": ["terraform", "aws", "ansible", "prometheus", "grafana", "helm", "git", "nginx", "monitoring", "security"]
+    },
+    {
+      "title": "Cloud Architect",
+      "category": "Infrastructure",
+      "icon": "☁️",
+      "description": "Design and manage scalable cloud infrastructure solutions.",
+      "core": ["aws", "cloud architecture", "networking", "security", "infrastructure as code"],
+      "optional": ["terraform", "azure", "gcp", "kubernetes", "docker", "cost optimization", "serverless", "load balancing", "disaster recovery", "compliance"]
+    },
+    {
+      "title": "Full Stack Developer",
+      "category": "Software Engineering",
+      "icon": "🔮",
+      "description": "Build end-to-end web applications across frontend and backend.",
+      "core": ["javascript", "python", "react", "sql", "rest api"],
+      "optional": ["typescript", "nodejs", "docker", "mongodb", "postgresql", "graphql", "nextjs", "fastapi", "redis", "testing"]
+    },
+    {
+      "title": "Data Engineer",
+      "category": "AI & Data",
+      "icon": "🔢",
+      "description": "Design and build data pipelines and warehouse infrastructure.",
+      "core": ["python", "sql", "spark", "data pipelines", "etl"],
+      "optional": ["airflow", "kafka", "dbt", "aws", "bigquery", "snowflake", "hadoop", "scala", "data modeling", "streaming"]
+    },
+    {
+      "title": "AI/LLM Engineer",
+      "category": "AI & Data",
+      "icon": "🧠",
+      "description": "Build applications powered by large language models and generative AI.",
+      "core": ["python", "llm", "prompt engineering", "langchain", "openai api"],
+      "optional": ["rag", "vector databases", "fine-tuning", "embeddings", "fastapi", "pinecone", "chromadb", "agents", "function calling", "evaluation"]
+    },
+    {
+      "title": "Cybersecurity Engineer",
+      "category": "Security",
+      "icon": "🔐",
+      "description": "Protect systems and data from threats and vulnerabilities.",
+      "core": ["network security", "penetration testing", "linux", "cryptography", "vulnerability assessment"],
+      "optional": ["siem", "firewalls", "python", "incident response", "compliance", "identity management", "cloud security", "forensics", "zero trust", "soc"]
+    },
+    {
+      "title": "Mobile Developer",
+      "category": "Software Engineering",
+      "icon": "📱",
+      "description": "Build native and cross-platform mobile applications.",
+      "core": ["react native", "javascript", "mobile ui", "api integration", "app deployment"],
+      "optional": ["swift", "kotlin", "typescript", "redux", "firebase", "push notifications", "app store optimization", "testing", "animations", "offline support"]
+    },
+    {
+      "title": "Product Manager",
+      "category": "Product",
+      "icon": "📋",
+      "description": "Define product vision and coordinate cross-functional teams.",
+      "core": ["product strategy", "roadmapping", "user research", "agile", "stakeholder management"],
+      "optional": ["data analysis", "sql", "a/b testing", "figma", "jira", "okrs", "competitive analysis", "pricing strategy", "go-to-market", "metrics"]
+    }
+  ]
+}
